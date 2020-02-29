@@ -16,7 +16,7 @@
   + 조건문 - 정원
   + > for, while, switch ~ case 
   + 반복문 - 준형
-  + > if ~ else if ~ else
+  + > if ~ elif ~ else
     
 * 나이브 베이즈 공부해오기 
   + 참고 사이트는 [여기](https://wikidocs.net/22892)
